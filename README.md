@@ -1,3 +1,4 @@
+```
 ██████╗  ██████╗     ██████╗  █████╗ ██╗   ██╗
 ██╔══██╗██╔═══██╗    ██╔══██╗██╔══██╗██║   ██║
 ██║  ██║██║   ██║    ██████╔╝███████║██║   ██║
@@ -5,7 +6,7 @@
 ██████╔╝╚██████╔╝    ██████╔╝██║  ██║╚██████╔╝
 ╚═════╝  ╚═════╝     ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ 
        30-DAY WORKOUT PLANNER | REACT
-       
+```    
 A simple and dynamic **30-day workout planner** built with React. Designed as a practice project, it focuses on component architecture, UI patterns, and persistent data handling.
 
 ## ✨ Features
