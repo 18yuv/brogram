@@ -1,4 +1,11 @@
-# 🏋️ 30-Day Workout Planner (React)
+██████╗  ██████╗     ██████╗  █████╗ ██╗   ██╗
+██╔══██╗██╔═══██╗    ██╔══██╗██╔══██╗██║   ██║
+██║  ██║██║   ██║    ██████╔╝███████║██║   ██║
+██║  ██║██║   ██║    ██╔══██╗██╔══██║██║   ██║
+██████╔╝╚██████╔╝    ██████╔╝██║  ██║╚██████╔╝
+╚═════╝  ╚═════╝     ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ 
+       30-DAY WORKOUT PLANNER | REACT
+       
 A simple and dynamic **30-day workout planner** built with React. Designed as a practice project, it focuses on component architecture, UI patterns, and persistent data handling.
 
 ## ✨ Features
@@ -32,15 +39,29 @@ A simple and dynamic **30-day workout planner** built with React. Designed as a 
 
 ---
 
-## 🌐 Live Demo
+## ✨ Features Overview
 
-🔗 **Live App:** *Coming soon*
+| Feature             | Description                          |
+| ------------------- | ------------------------------------ |
+| 🔓 Unlock Progress  | Finish a day to unlock the next one  |
+| 🟥🟩Visual Status  | Easy red/green progress feedback     |
+| 💾 Auto Saving      | Local storage remembers everything   |
+| 🏋️ Weight Logging   | Track weights per exercise           |
+| 🔥 Warmups Included | No weights required                  |
+| 📘 Modal Info       | Detailed exercise instructions       |
+| ⚛️ Component-Based  | Clean and dynamic React architecture |
+| 🎨 Fanta CSS        | Lightweight styling library          |
+
+
+## 🎥 App Preview
+
+![App Demo](link-to-your-gif)
 
 ---
 
-## 📸 Screenshots / Preview
+## 🌐 Live Demo
 
-*Add screenshots or a GIF here once deployed.*
+🔗 **Live App:** *Coming soon*
 
 ---
 
