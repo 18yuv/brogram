@@ -61,11 +61,11 @@ A simple and dynamic **30-day workout planner** built with React. Designed as a 
 
 ## 🎥 App Preview
 
-![App Demo](./public/demo.mp4)
-
+[App demo](https://github.com/18yuv/brogram/issues/1#issue-3636741480)
 
 ## 🌐 Live Demo
 
+Live link:-
 [Brogram](https://30dayworkout.netlify.app/)
 
 ## 🎯 Purpose
