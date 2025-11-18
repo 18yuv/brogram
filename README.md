@@ -61,7 +61,7 @@ A simple and dynamic **30-day workout planner** built with React. Designed as a 
 
 ## 🎥 App Preview
 
-[App demo](https://github.com/18yuv/brogram/issues/1#issue-3636741480)
+![App demo](https://github.com/user-attachments/assets/a22dd14f-6c64-4e71-816b-a856aa7e38bc)
 
 ## 🌐 Live Demo
 
