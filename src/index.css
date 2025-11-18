@@ -211,6 +211,10 @@ button.help-icon:hover {
     gap: 1rem;
 }
 
+footer a{
+    text-decoration: none;
+}
+
 @media (min-width: 640px) {
     body {
         gap: 2rem;

@@ -44,7 +44,6 @@ A simple and dynamic **30-day workout planner** built with React. Designed as a 
 * **Styled with Fanta CSS**
   Clean, lightweight styling library.
 
----
 
 ## ✨ Features Overview
 
@@ -62,15 +61,12 @@ A simple and dynamic **30-day workout planner** built with React. Designed as a 
 
 ## 🎥 App Preview
 
-![App Demo](link-to-your-gif)
+![App Demo](./public/demo.mp4)
 
----
 
 ## 🌐 Live Demo
 
-🔗 **Live App:** *Coming soon*
-
----
+[Brogram](https://30dayworkout.netlify.app/)
 
 ## 🎯 Purpose
 
